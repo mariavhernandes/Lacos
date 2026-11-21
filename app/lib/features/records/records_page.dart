@@ -16,7 +16,7 @@ class RecordsPage extends StatefulWidget {
 class _RecordsPageState extends State<RecordsPage> {
   // IP DO COMPUTADOR NA REDE WI-FI
   // static const String _baseUrl = 'http://192.168.15.154:3000';
-  static const String _baseUrl = 'http://10.49.165.207:3000';
+static const String _baseUrl = 'http://10.145.140.207:3000';
 
   List<Map<String, dynamic>> _photos = [];
 

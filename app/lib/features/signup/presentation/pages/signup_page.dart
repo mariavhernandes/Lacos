@@ -1225,13 +1225,13 @@ class _StepContentState extends State<_StepContent> {
                   );
                 },
               ),
-              const SizedBox(height: 16),
-              _input(
-                label: 'E-mail do idoso (opcional)',
-                hint: 'Digite o e-mail do idoso que deseja vincular',
-                controller: widget.elderEmailController,
-                keyboardType: TextInputType.emailAddress,
-              ),
+              // const SizedBox(height: 16),
+              // _input(
+              //   label: 'E-mail do idoso (opcional)',
+              //   hint: 'Digite o e-mail do idoso que deseja vincular',
+              //   controller: widget.elderEmailController,
+              //   keyboardType: TextInputType.emailAddress,
+              // ),
               const SizedBox(height: 18),
               Row(
                 crossAxisAlignment: CrossAxisAlignment.center,
